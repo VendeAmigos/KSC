@@ -1,0 +1,39 @@
+{
+  "name": "ksc-website",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "sanity:dev": "sanity dev",
+    "sanity:build": "sanity build",
+    "sanity:deploy": "sanity deploy",
+    "clean": "rm -rf .next node_modules/.cache",
+    "setup": "node scripts/setup-sanity.js"
+  },
+  "dependencies": {
+    "@sanity/client": "^6.8.6",
+    "@sanity/image-url": "^1.1.0",
+    "@sanity/vision": "^4.5.0",
+    "framer-motion": "^10.16.16",
+    "next": "^14.1.0",
+    "next-sanity": "^10.0.13",
+    "react": "^18",
+    "react-dom": "^18",
+    "sanity": "^4.5.0",
+    "styled-components": "^6.1.19"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "^14.1.0",
+    "postcss": "^8",
+    "tailwindcss": "^3.3.0",
+    "typescript": "^5"
+  }
+}

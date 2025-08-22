@@ -1,0 +1,24 @@
+{
+  "name": "ksc-website",
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/next"
+    }
+  ],
+  "env": {
+    "NEXT_PUBLIC_SANITY_PROJECT_ID": "t6mz9vxd",
+    "NEXT_PUBLIC_SANITY_DATASET": "production"
+  },
+  "routes": [
+    {
+      "src": "/studio/(.*)",
+      "dest": "/studio/index.html"
+    },
+    {
+      "src": "/src/(.*)",
+      "dest": "/src/index.html"
+    }
+  ]
+}
